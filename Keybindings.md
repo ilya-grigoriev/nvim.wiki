@@ -72,3 +72,5 @@ Processing|Mode|Executing|Description|
 `<C-\>`|n|`:ToggleTerm<CR>`|Launching terminal|
 `gcc`|n||Commenting code|
 `gc`|v||Commenting code|
+`,hm`|n|`:lua require("harpoon.ui").toggle_quick_menu()`|Showing Harpoon menu|
+`,ha`|n|`:lua require("harpoon.mark").add_file()`|Adding file to Harpoon menu|
