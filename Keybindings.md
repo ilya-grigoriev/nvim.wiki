@@ -9,6 +9,8 @@ Processing|Mode|Executing|Description|
 `,tn`|n|`:tabnew<CR>`|Create new tab|
 `,s`|n|`:%s/`|Launching substituting words|
 `<C-b>`|n|`<C-^><CR>`|Switching between buffers|
+`,b`|n|`:buffers<CR>`|Showing NeoVim buffers|
+`,bd`|n|`:%bd<CR>`|Deleting all NeoVim buffers|
 
 ***
 LSP:
