@@ -27,6 +27,7 @@ Processing|Mode|Executing|Description|
 `<Space>rn`|n|`<cmd>lua vim.lsp.buf.rename()<CR>`|Rename element|
 `,ca`|n|`<cmd>lua vim.lsp.buf.code_action()<CR>`|LSP Code action|
 `gr`|n|`<cmd>lua vim.lsp.buf.references()<CR>`|LSP References|
+`<S-f>`|n|`:ALEFix black isort<CR>`|Calling LSP fixters|
 
 
 ***
