@@ -17,18 +17,19 @@ Processing|Mode|Executing|Description|
 LSP:
 Processing|Mode|Executing|Description|
 ----------|----|---------|-----------|
-`<C-y>`|n||LSP Complete|
+`,e`|n|`<cmd>lua vim.diagnostic.open_float()`|Vim Diagnostic|
+`<C-y>`|n|`<cmd>lua require('cmp').complete()<CR>`|LSP Complete|
 `<C-e>`|n||Close preview LSP Complete|
 `gd`|n|`<cmd>lua vim.lsp.buf.definition()<CR>`|LSP Definition|
 `gD`|n|`<cmd>lua vim.lsp.buf.declaration()<CR>`|LSP Declaration|
 `<S-k>`|n|`<cmd>lua vim.lsp.buf.hover()<CR>`|LSP Hover|
 `<C-k>`|n|`<cmd>lua vim.lsp.buf.signature_help()<CR>`|LSP Signature help|
-`<Space>wa`|n|`<cmd>lua vim.lsp.buf.add_workspace_folder()<CR>`|Add workspace folder|
-`<Space>wr`|n|`<cmd>lua vim.lsp.buf.remove_workspace_folder()<CR>`|Remove workpace foler|
-`<Space>rn`|n|`<cmd>lua vim.lsp.buf.rename()<CR>`|Rename element|
+`,wa`|n|`<cmd>lua vim.lsp.buf.add_workspace_folder()<CR>`|Add workspace folder|
+`,wr`|n|`<cmd>lua vim.lsp.buf.remove_workspace_folder()<CR>`|Remove workpace foler|
+`,rn`|n|`<cmd>lua vim.lsp.buf.rename()<CR>`|Rename element|
 `,ca`|n|`<cmd>lua vim.lsp.buf.code_action()<CR>`|LSP Code action|
 `gr`|n|`<cmd>lua vim.lsp.buf.references()<CR>`|LSP References|
-`<S-f>`|n|`:ALEFix black isort<CR>`|Calling LSP fixters|
+`,f`|n|`<cmd> lua vim.lsp.buf.format{ async = true }<CR>`|LSP Format code|
 
 
 ***
