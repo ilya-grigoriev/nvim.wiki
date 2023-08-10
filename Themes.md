@@ -1,0 +1,1 @@
+- There are two themes: `hyper` and `doom`.
