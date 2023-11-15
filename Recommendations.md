@@ -1,2 +1,0 @@
-- ~~Don't switch too quickly between saving a file and opening ToggleTerm, because this may cause opening formatted file in ToggleTerm.~~
-- If you want to use [jdtls](https://github.com/mfussenegger/nvim-jdtls), then install [eclipse.jdt.ls](https://github.com/eclipse-jdtls/eclipse.jdt.ls) must be executed in the home directory (`/home/{your_username}/`).
